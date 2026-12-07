@@ -85,22 +85,27 @@ nav h2 {
 }
 
 /* Card edukasi dan artikel */
-.kumpulan-card {
-    display: flex;
-    flex-wrap: wrap;
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 15px;
 }
 
 .card {
-    background-color: white;
-    padding: 20px;
-    border-radius: 8px;
-    width: 250px;
-    box-shadow: 0 2px 5px #ccc;
+    padding: 25px;
+    min-height: 220px;
+    border-radius: 12px;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.17);
+    background: white;
 }
 
 .card h3 {
-    margin-top: 0;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 18px;
 }
 
 /* Kuis */
