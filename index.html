@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NARKOCARE - Edukasi Bahaya Narkoba</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>NARKOCARE</h2>
+        <div class="menu">
+            <button onclick="bukaHalaman('beranda')">Beranda</button>
+            <button onclick="bukaHalaman('edukasi')">Edukasi</button>
+            <button onclick="bukaHalaman('kuis')">Kuis</button>
+            <button onclick="bukaHalaman('artikel')">Artikel</button>
+            <button onclick="bukaHalaman('bantuan')">Bantuan</button>
+        </div>
+    </nav>
+
+    <!-- BERANDA -->
+    <section id="beranda" class="halaman">
+        <div class="hero">
+            <h1>NARKOCARE</h1>
+            <h2>"Kenali Bahayanya, Lindungi Dirimu."</h2>
+            <p>
+                NARKOCARE adalah website edukasi yang memberikan
+                informasi tentang bahaya narkoba, dampaknya bagi tubuh,
+                dan cara mencegah penyalahgunaan narkoba.
+            </p>
+            <button class="tombol" onclick="bukaHalaman('edukasi')">
+                Mulai Belajar
+            </button>
+            <button class="tombol" onclick="bukaHalaman('kuis')">
+                Mulai Kuis
+            </button>
+        </div>
+    </section>
+
+    <!-- EDUKASI -->
+    <section id="edukasi" class="halaman">
+        <h1>Edukasi Bahaya Narkoba</h1>
+        <div class="kumpulan-card">
+            <div class="card">
+                <h3>Pengertian Narkoba</h3>
+                <p>
+                    Narkoba adalah istilah yang digunakan untuk berbagai
+                    zat yang dapat memengaruhi kerja otak dan tubuh.
+                    Penyalahgunaannya dapat menyebabkan ketergantungan
+                    dan masalah kesehatan.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Jenis-Jenis Narkoba</h3>
+                <p>
+                    Narkoba memiliki berbagai jenis, seperti narkotika,
+                    psikotropika, dan zat adiktif lainnya. Setiap jenis
+                    dapat memberikan dampak yang berbeda bagi tubuh.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Bahaya Narkoba</h3>
+                <p>
+                    Penyalahgunaan narkoba dapat menyebabkan gangguan
+                    kesehatan, kecanduan, masalah belajar, dan masalah
+                    dalam kehidupan sehari-hari.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Dampak Narkoba</h3>
+                <p>
+                    Dampak narkoba dapat memengaruhi kesehatan fisik,
+                    mental, hubungan dengan orang lain, pendidikan,
+                    dan masa depan.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Cara Mencegah Penyalahgunaan</h3>
+                <p>
+                    Pencegahan dapat dilakukan dengan memahami bahayanya,
+                    memilih pergaulan yang sehat, berani menolak ajakan
+                    menggunakan narkoba, dan mencari bantuan jika diperlukan.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- KUIS -->
+    <section id="kuis" class="halaman">
+        <h1>Kuis Bahaya Narkoba</h1>
+
+        <div class="soal">
+            <p><b>1. Apa salah satu dampak penyalahgunaan narkoba?</b></p>
+            <label><input type="radio" name="soal1" value="a"> Meningkatkan kesehatan</label>
+            <label><input type="radio" name="soal1" value="b"> Menyebabkan ketergantungan</label>
+            <label><input type="radio" name="soal1" value="c"> Membuat tubuh selalu sehat</label>
+        </div>
+
+        <div class="soal">
+            <p><b>2. Apa yang sebaiknya dilakukan ketika diajak menggunakan narkoba?</b></p>
+            <label><input type="radio" name="soal2" value="a"> Mencoba sekali</label>
+            <label><input type="radio" name="soal2" value="b"> Mengikuti teman</label>
+            <label><input type="radio" name="soal2" value="c"> Menolak dan menjauh</label>
+        </div>
+
+        <div class="soal">
+            <p><b>3. Siapa yang dapat menjadi tempat meminta bantuan?</b></p>
+            <label><input type="radio" name="soal3" value="a"> Orang dewasa yang dipercaya</label>
+            <label><input type="radio" name="soal3" value="b"> Orang yang tidak dikenal</label>
+            <label><input type="radio" name="soal3" value="c"> Tidak perlu meminta bantuan</label>
+        </div>
+
+        <div class="soal">
+            <p><b>4. Mengapa remaja perlu mengetahui bahaya narkoba?</b></p>
+            <label><input type="radio" name="soal4" value="a"> Agar dapat mencobanya</label>
+            <label><input type="radio" name="soal4" value="b"> Agar dapat menghindari penyalahgunaan</label>
+            <label><input type="radio" name="soal4" value="c"> Agar mengikuti teman</label>
+        </div>
+
+        <div class="soal">
+            <p><b>5. Apa salah satu cara mencegah penyalahgunaan narkoba?</b></p>
+            <label><input type="radio" name="soal5" value="a"> Memilih pergaulan yang sehat</label>
+            <label><input type="radio" name="soal5" value="b"> Mencoba narkoba</label>
+            <label><input type="radio" name="soal5" value="c"> Menyembunyikan masalah</label>
+        </div>
+
+        <button class="tombol" onclick="cekKuis()">Lihat Hasil</button>
+        <button class="tombol" onclick="ulangKuis()">Ulangi Kuis</button>
+        <div id="hasil"></div>
+    </section>
+
+    <!-- ARTIKEL -->
+    <section id="artikel" class="halaman">
+        <h1>Artikel</h1>
+        <div class="kumpulan-card">
+            <div class="card">
+                <h3>Bahaya Narkoba bagi Remaja</h3>
+                <p>
+                    Penyalahgunaan narkoba dapat mengganggu kesehatan
+                    dan kehidupan remaja. Karena itu, remaja perlu
+                    mengetahui bahayanya agar dapat menghindari
+                    penyalahgunaan narkoba.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Cara Menolak Ajakan Teman</h3>
+                <p>
+                    Jika ada teman yang mengajak menggunakan narkoba,
+                    kita dapat mengatakan tidak dengan tegas dan
+                    menjauh dari situasi tersebut. Jika merasa kesulitan,
+                    mintalah bantuan kepada orang dewasa yang dipercaya.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Pentingnya Lingkungan Pertemanan yang Sehat</h3>
+                <p>
+                    Lingkungan pertemanan yang sehat dapat membantu kita
+                    melakukan kegiatan positif dan menghindari perilaku
+                    yang dapat membahayakan diri sendiri.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANTUAN -->
+    <section id="bantuan" class="halaman">
+        <div class="bantuan-panel">
+            <h1>Ke mana mencari bantuan?</h1>
+            <p class="bantuan-pembuka">
+                Jika kamu atau temanmu membutuhkan bantuan, mulailah dengan
+                orang dewasa tepercaya. Mencari pertolongan bukan sesuatu
+                yang memalukan.
+            </p>
+
+            <div class="daftar-bantuan">
+                <article class="card-bantuan">
+                    <h2>Di sekolah</h2>
+                    <p>Guru BK, wali kelas, atau petugas sekolah yang dipercaya.</p>
+                </article>
+
+                <article class="card-bantuan">
+                    <h2>Di rumah</h2>
+                    <p>Orang tua, wali, atau anggota keluarga yang dapat membantu.</p>
+                </article>
+
+                <article class="card-bantuan">
+                    <h2>Layanan kesehatan</h2>
+                    <p>Puskesmas, rumah sakit, dokter, atau tenaga kesehatan.</p>
+                </article>
+
+                <article class="card-bantuan">
+                    <h2>Informasi resmi</h2>
+                    <p>Kunjungi <a href="https://bnn.go.id/" target="_blank" rel="noopener noreferrer">situs BNN</a>
+                        untuk informasi resmi.</p>
+                </article>
+            </div>
+        </div>
+
+        <div class="sumber-informasi">
+            <h2>Sumber informasi</h2>
+            <ul>
+                <li>
+                    <a href="https://bnn.go.id/" target="_blank" rel="noopener noreferrer">
+                        Badan Narkotika Nasional (BNN)
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.who.int/" target="_blank" rel="noopener noreferrer">
+                        World Health Organization (WHO)
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>Website NARKOCARE - Edukasi Bahaya Narkoba</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

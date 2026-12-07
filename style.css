@@ -1,0 +1,260 @@
+/* Pengaturan dasar */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #fff;
+    color: #263746;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+.menu button {
+    background: none;
+    border: none;
+    color: white;
+    margin: 5px;
+    padding: 8px 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Menu yang sedang dipilih */
+.menu button.aktif {
+    color: #2980b9;
+}
+
+.menu button:hover {
+    color: #2980b9;
+}
+
+/* Halaman */
+.halaman {
+    display: none;
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.halaman.aktif {
+    display: block;
+}
+
+/* Beranda */
+.hero {
+    text-align: center;
+    background-color: white;
+    padding: 50px 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+/* Tombol */
+.tombol {
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tombol:hover {
+    background-color: #1b2836;
+}
+
+/* Card edukasi dan artikel */
+.kumpulan-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 250px;
+    box-shadow: 0 2px 5px #ccc;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* Kuis */
+.soal {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.soal label {
+    display: block;
+    margin: 10px 0;
+}
+
+/* Hasil kuis */
+#hasil {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Halaman Bantuan */
+.bantuan-panel {
+    background-color: #fff;
+    color: #1f1f1f;
+    padding: 38px;
+    border-radius: 16px;
+}
+
+.bantuan-panel>h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin: 0 0 14px;
+}
+
+.bantuan-pembuka {
+    color: #1f1f1f;
+    line-height: 1.7;
+    max-width: 720px;
+    margin-bottom: 28px;
+}
+
+.daftar-bantuan {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.card-bantuan {
+    border: 1px solid rgba(221, 231, 218, 0.28);
+    border-radius: 11px;
+    padding: 19px 22px;
+    background-color: rgba(255, 255, 255, 0.035);
+}
+
+.card-bantuan h2 {
+    color: #1f1f1f;
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.card-bantuan p {
+    color: #1f1f1f;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.card-bantuan a {
+    color: #1f1f1f;
+    text-decoration: underline;
+}
+
+.card-bantuan a:hover {
+    color: #ffffff;
+}
+
+/* Sumber informasi */
+.sumber-informasi {
+    margin-top: 28px;
+    padding: 22px 4px;
+}
+
+.sumber-informasi h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 27px;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+.sumber-informasi ul {
+    padding-left: 22px;
+    line-height: 2;
+}
+
+.sumber-informasi a {
+    color: #2c3e50;
+}
+
+.sumber-informasi a:hover {
+    color: #183f35;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    nav {
+        display: block;
+        text-align: center;
+    }
+
+    .menu {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu button {
+        margin: 3px;
+    }
+
+    .halaman {
+        padding: 20px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .bantuan-panel {
+        padding: 25px 19px;
+    }
+
+    .bantuan-panel>h1 {
+        font-size: 32px;
+    }
+
+    .card-bantuan {
+        padding: 17px;
+    }
+}
